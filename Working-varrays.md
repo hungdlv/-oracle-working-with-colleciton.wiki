@@ -1,10 +1,10 @@
-### Creating a Varray type. 
+### Creating a Varray type within a schema.
 A varray type is created with the CREATE TYPE statement.
 ```
 CREATE OR REPLACE TYPE <MYTYPE_NAME> IS VARRAY(N) OF <ELEMENT_TYPE> [NOT NULL];
 ```
 
-### For example,
+#### For example,
 ```sql
 CREATE OR REPLACE TYPE mytype_va IS VARRAY(5) OF VARCHAR2(100);
 ```
@@ -14,7 +14,7 @@ CREATE OR REPLACE TYPE mytype_va IS VARRAY(5) OF VARCHAR2(100);
 TYPE <MYTYPE_NAME> IS VARRAY OF <ELEMENT_TYPE> [NOT NULL];
 ```
 
-### For example,
+#### For example,
 ```sql
 DECLARE
   TYPE items_va IS VARRAY(5) of VARCHAR2(100) ;
