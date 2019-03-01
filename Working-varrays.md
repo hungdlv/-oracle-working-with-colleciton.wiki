@@ -141,3 +141,23 @@ BEGIN
    
 END;
 ```
+
+#### For other example, using Extend in loop cursor.
+```sql
+DECLARE
+  TYPE sachs_va IS VARRAY(5) of VARCHAR2(60) ;
+  l_sachs_va      sachs_va := sachs_va();
+  CURSOR cur_get_sachs IS
+     SELECT *
+         FROM sachs
+     WHERE ROWNUM < 6;
+BEGIN 
+   FOR get_sachs_var IN cur_get_sachs LOOP
+     l_sachs_va.EXTEND; 
+     l_sachs_va(l_sachs_va.LAST) := get_sachs_var.sach_name;
+   END LOOP;
+   FOR i IN l_sachs_va.FIRST .. l_sachs_va.LAST LOOP
+     DBMS_OUTPUT.PUT_LINE(l_sachs_va(i));
+   END LOOP;
+END;
+```
