@@ -17,8 +17,7 @@
 				</ul>
 			</li>
 			<li><a href="Varray-with-catch-exception">Varray with catch exception</a></li>
-			<li><a href="Varray-excercise">Varray excercise</a></li>
-			
+			<li><a href="Varray-excercise">Varray excercise</a></li>			
 		</ul>
 	</li>
 	<li>Multilevel Collection
