@@ -19,7 +19,12 @@
 			</li>
 			<li><a href="Varray-with-catch-exception">Varray with catch exception</a></li>
 			<li><a href="Varray-excercise">Varray excercise</a></li>
-			<li><a href="Multilevel-Collection">Multilevel Collection Sample</a></li>			
+			<li>Multilevel Collection
+				<ul>
+					<li><a href="Multilevel-Collection">Associated within associated</a></li>
+					<li><a href="Multilevel-Collection-nested-within-nested">Nested within Nested</a></li>
+				</ul>
+			</li>
 		</ul>
-	</li>	
+	</li>
 </ul>
