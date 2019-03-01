@@ -1,5 +1,4 @@
-### Dictionary
----
+# Dictionary
 <ul>
 	<li>
 		<a href="Init-DB">Initial DB for sample</a>
