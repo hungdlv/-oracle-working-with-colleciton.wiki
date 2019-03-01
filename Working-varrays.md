@@ -55,7 +55,7 @@ END;
 ```
 
 #### For other example, using Extend(n)
-```
+```sql
 DECLARE
   TYPE sachs_rec IS RECORD( sach_name  sachs.sach_name%TYPE,
                                 count  NUMBER);
