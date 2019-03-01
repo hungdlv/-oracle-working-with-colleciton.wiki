@@ -17,7 +17,8 @@
 					<li><a href="Working-varrays#for-other-example-using-extend-in-loop-cursor">extend(n,m) and Loop cursor</a></li>	
 				</ul>
 			</li>
-			<li><a href="Varray-with-catch-exception">Varray with catch exception</a></li>		
+			<li><a href="Varray-with-catch-exception">Varray with catch exception</a></li>
+			<li><a href="Varray-excercise">Varray excercise</a></li>
 		</ul>
 	</li>	
 </ul>
