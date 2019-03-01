@@ -16,8 +16,7 @@
 					<li><a href="Working-varrays#for-other-example-using-extendnm-and-trim--delete-method">Example using extend(n,m) and TRIM & DELETE method</a></li>
 					<li><a href="Working-varrays#for-other-example-using-extend-in-loop-cursor">Example using extend(n,m) and Loop cursor</a></li>	
 				</ul>
-			</li>
-			
+			</li>			
 		</ul>
 	</li>	
 </ul>
