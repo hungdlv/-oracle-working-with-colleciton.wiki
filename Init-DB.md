@@ -1,11 +1,3 @@
-                    
-```seq
-Andrew->China: Says Hello 
-Note right of China: China thinks\na``````bout it 
-China-->Andrew: How are you? 
-Andrew->>China: I am good thanks!
-```
-
 ### Template Init DB
 ```sql
 CREATE TABLE SINHVIENS (
