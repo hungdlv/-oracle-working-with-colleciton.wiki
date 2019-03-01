@@ -27,7 +27,7 @@ BEGIN
 END;
 ```
 
-#### For other example, using keyword **Extend** for a varray type within a PL/SQL is
+#### For other example, using Extend
 ```sql
 DECLARE
   TYPE sachs_rec IS RECORD( sach_name  sachs.sach_name%TYPE,
@@ -47,6 +47,27 @@ BEGIN
   l_sachs_va.EXTEND; 	
   l_sachs_va(l_sachs_va.LAST).sach_name := 'C++';
   l_sachs_va(l_sachs_va.LAST).count := 3;
+
+  DBMS_OUTPUT.PUT_LINE( l_sachs_va(1).sach_name);
+  DBMS_OUTPUT.PUT_LINE( l_sachs_va.COUNT);
+   
+END;
+```
+
+#### For other example, using Extend(n)
+```
+DECLARE
+  TYPE sachs_rec IS RECORD( sach_name  sachs.sach_name%TYPE,
+                                count  NUMBER);
+  TYPE sachs_va IS VARRAY(5) of sachs_rec ;
+  l_sachs_va  sachs_va := sachs_va();
+ 
+BEGIN
+  l_sachs_va.EXTEND(2); 
+  l_sachs_va(1).sach_name := 'LAP TRINH CSHARP';
+  l_sachs_va(1).count := 1;
+  l_sachs_va(2).sach_name := 'CAU TRUC DU LIEU';
+  l_sachs_va(2).count := 2;
 
   DBMS_OUTPUT.PUT_LINE( l_sachs_va(1).sach_name);
   DBMS_OUTPUT.PUT_LINE( l_sachs_va.COUNT);
