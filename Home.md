@@ -1,1 +1,1 @@
-Welcome to the -oracle-working-with-colleciton wiki!
+Welcome to the oracle working with colleciton!
