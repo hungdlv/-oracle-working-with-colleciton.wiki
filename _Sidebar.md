@@ -32,6 +32,8 @@
 		<ul>
 			<li>
 				<a href="Collection-Methods#example-1-keywords-delete-exists-last">Keywords DELETE, EXISTS, LAST</a>
+			</li>
+			<li>
 				<a href="Collection-Methods#example-2-iterating-in-collection">Example 2: Iterating in collection</a>
 			</li>
 		</ul>
