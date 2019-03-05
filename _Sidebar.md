@@ -7,11 +7,23 @@
 		<ul>
 			<li>
 				<a href="Associative-Arrays#example-1-declare-and-using-associative-arrays">Declare and using Associative Arrays</a>
+			</li>
+			<li>
 				<a href="Associative-Arrays#example-2-using-cursor-to-asign-value-in-associative-arrays">Using Cursor to asign value in Associative Arrays</a>
+			</li>
+			<li>
 				<a href="Associative-Arrays-2#example-3-declare-and-assign-value">Declare and assign value</a>
+			</li>
+			<li>
 				<a href="Associative-Arrays-2#example-4-cases-throw-exception">Cases throw exception</a>
+			</li>
+			<li>
 				<a href="Associative-Arrays-3#example-31-keyword-first--next-in-associative-arrays">Keyword First & Next in associative arrays</a>
+			</li>
+			<li>
 				<a href="Associative-Arrays-3#example-32-keyword-first--next-in-associative-arrays">Keyword First & Next in associative arrays using index by varchar2</a>
+			</li>
+			<li>
 				<a href="Associative-Arrays-4#demo-using-associative-arrays">Demo</a>
 			</li>
 		</ul>
