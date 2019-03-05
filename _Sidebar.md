@@ -28,6 +28,14 @@
 			</li>
 		</ul>
 	</li>
+	<li>Collection Methods
+		<ul>
+			<li>
+				<a href="Collection-Methods#example-1-keywords-delete-exists-last">Keywords DELETE, EXISTS, LAST</a>
+				<a href="Collection-Methods#example-2-iterating-in-collection">Example 2: Iterating in collection</a>
+			</li>
+		</ul>
+	</li>
 	<li>Varray
 		<ul>
 			<li><a href="Working-varrays">The basic syntax</a>
