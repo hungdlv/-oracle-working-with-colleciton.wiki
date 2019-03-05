@@ -1,4 +1,4 @@
-#### Keyword First & Next in associative arrays 
+#### Example 3.1: Keyword First & Next in associative arrays 
 ```sql
 DECLARE
    TYPE sachs_aa IS TABLE OF VARCHAR2(60) INDEX BY BINARY_INTEGER;
@@ -18,7 +18,7 @@ BEGIN
 END;
 ```
 
-#### keyword First & Next in associative arrays
+#### Example 3.2: keyword First & Next in associative arrays
 ```sql
 DECLARE
    TYPE sachs_aa IS TABLE OF NUMBER INDEX BY VARCHAR2(20);
