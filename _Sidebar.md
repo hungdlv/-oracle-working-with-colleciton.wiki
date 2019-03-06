@@ -3,6 +3,11 @@
 	<li>
 		<a href="Init-DB">Initial DB for sample</a>
 	</li>	
+	<li>String Utils
+		<ul>
+			<li><a href="Varchar2#generate-uppercase-and-lowercase-alpanumeric-random">Random a string</a></li>
+		</ul>
+	</li>
 	<li>Associative Arrays
 		<ul>
 			<li>
